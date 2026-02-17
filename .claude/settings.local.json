@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(go env:*)",
+      "Bash(grep:*)",
+      "Bash(find:*)",
+      "Bash(go build:*)",
+      "Bash(ip -4 addr show:*)",
+      "Bash(ip link:*)"
+    ]
+  }
+}
